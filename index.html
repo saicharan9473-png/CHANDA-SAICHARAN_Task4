@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101126">
+  <title>Sign in · SecureGate</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="login">
+  <main class="auth-shell">
+    <section class="brand-panel" aria-label="About SecureGate">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>SecureGate</a>
+      <div class="brand-copy"><span class="eyebrow">YOUR SPACE, SECURED</span><h1>A calmer way<br>to sign in.</h1><p>A clean, simple place to manage your account and pick up where you left off.</p></div>
+      <div class="brand-foot"><span class="status-dot"></span>Secure access, made simple</div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="form-panel">
+      <div class="mobile-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>SecureGate</a></div>
+      <div class="form-wrap">
+        <span class="eyebrow">WELCOME BACK</span><h2>Sign in to your account</h2><p class="subtitle">Enter your details below to continue.</p>
+        <div class="demo-note"><span aria-hidden="true">ⓘ</span> Frontend demonstration · Not production-secure authentication</div>
+        <form id="login-form" novalidate>
+          <div class="field"><label for="login-email">Email address</label><input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field"><div class="label-row"><label for="login-password">Password</label></div><div class="password-wrap"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false" data-toggle="login-password">Show</button></div></div>
+          <div class="form-options"><label class="check-label"><input id="remember-me" type="checkbox"><span class="custom-check" aria-hidden="true"></span>Remember me</label><span class="quiet">Demo account storage</span></div>
+          <p class="form-message" id="login-message" role="alert" aria-live="polite"></p>
+          <button class="primary-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="switch-copy">New to SecureGate? <a href="register.html">Create an account</a></p>
+      </div>
+      <footer class="panel-footer">© <span data-year></span> SecureGate <span>·</span> A frontend demonstration</footer>
+    </section>
+  </main>
+</body>
+</html>

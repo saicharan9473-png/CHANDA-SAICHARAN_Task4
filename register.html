@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101126">
+  <title>Create account · SecureGate</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body data-page="register">
+  <main class="auth-shell register-shell">
+    <section class="brand-panel" aria-label="About SecureGate"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>SecureGate</a><div class="brand-copy"><span class="eyebrow">A BETTER WAY IN</span><h1>Your next<br>chapter starts here.</h1><p>Create your account in just a moment. Your personal dashboard is waiting.</p></div><div class="brand-foot"><span class="status-dot"></span>Simple setup. Your own space.</div><div class="orb orb-one"></div><div class="orb orb-two"></div></section>
+    <section class="form-panel"><div class="mobile-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>SecureGate</a></div><div class="form-wrap">
+      <span class="eyebrow">GET STARTED</span><h2>Create your account</h2><p class="subtitle">A few details and you’re all set.</p><div class="demo-note"><span aria-hidden="true">ⓘ</span> Frontend demonstration · Not production-secure authentication</div>
+      <form id="register-form" novalidate>
+        <div class="field"><label for="register-name">Full name</label><input id="register-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="register-email">Email address</label><input id="register-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="register-password">Password</label><div class="password-wrap"><input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required aria-describedby="password-strength"><button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false" data-toggle="register-password">Show</button></div><div class="strength" id="password-strength"><div class="strength-track"><span></span></div><span class="strength-label">Use at least 8 characters</span></div></div>
+        <div class="field"><label for="confirm-password">Confirm password</label><div class="password-wrap"><input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again" required><button class="toggle-password" type="button" aria-label="Show password" aria-pressed="false" data-toggle="confirm-password">Show</button></div></div>
+        <p class="form-message" id="register-message" role="alert" aria-live="polite"></p><button class="primary-button" type="submit">Create account <span aria-hidden="true">→</span></button>
+      </form><p class="switch-copy">Already have an account? <a href="index.html">Sign in</a></p>
+    </div><footer class="panel-footer">© <span data-year></span> SecureGate <span>·</span> A frontend demonstration</footer></section>
+  </main>
+</body>
+</html>
